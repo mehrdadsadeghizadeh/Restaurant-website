@@ -1,0 +1,197 @@
+.SendingServices {
+  margin: 130px 0 110px 0;
+  position: relative;
+  overflow: hidden;
+}
+.SendingServices-items {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+}
+.SendingServices-img img {
+  width: 570px;
+  height: 500px;
+  object-fit: contain;
+}
+.SendingServices-Description__title {
+  color: var(--color-text);
+  font-size: 2.2rem;
+}
+.SendingServices-Description__title p:nth-child(2) {
+  margin-top: 14px;
+}
+.SendingServices-Description__title span {
+  position: relative;
+  display: inline-block;
+  overflow: hidden;
+  margin-bottom: -25px;
+  padding-bottom: clamp(1rem, 2vmin, 2rem);
+}
+.SendingServices-Description__title span:after {
+  content: "";
+  position: absolute;
+  top: 92%;
+  height: 150%;
+  aspect-ratio: 2.5 / 1;
+  left: 50%;
+  transform: translate(-50%, -10%);
+  border-radius: 50%;
+  border: 6px solid var(--background-color-light);
+}
+.SendingServices-Description__text {
+  width: 510px;
+  margin-top: 42px;
+  line-height: 24px;
+  color: var(--color-text-light-dark);
+}
+.SendingServices-Description__location {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  margin-top: 42px;
+  gap: 12px;
+  background-color: var(--background-color-very-bright);
+  width: 240px;
+  padding: 6px;
+  border-radius: 9px;
+}
+
+.SendingServices-Description__location img {
+  width: 50px;
+  height: 50px;
+  background-color: rgb(35, 197, 108);
+  border-radius: 50%;
+  padding: 10px;
+}
+.SendingServices-Description__location__title {
+  color: var(--color-text-dark2);
+  font-weight: bold;
+  font-size: 14px;
+}
+.SendingServices-Description__location__text {
+  font-size: 12px;
+  margin-top: 8px;
+  color: var(--color-text-light-dark);
+}
+.sendingServices__right__leaf {
+  position: absolute;
+  top: 0px;
+  right: -45px;
+  background-image: url("./sendingServicesImg/transparent-palm-leaf-bright-green-leaf-with-serrated-edge661d71bcb77dc8.21986959.png");
+  width: 210px;
+  height: 210px;
+  object-fit: contain;
+  background-size: 100%;
+  background-repeat: no-repeat;
+}
+.sendingServices__right__Strawberries {
+  position: absolute;
+  top: 80px;
+  right: 0;
+  background-image: url("./sendingServicesImg/be2735ec6ccd187284dbf211efc7109d.png");
+  width: 105px;
+  height: 134px;
+  object-fit: contain;
+  background-size: 100%;
+  background-repeat: no-repeat;
+  z-index: -1;
+}
+.sendingServices__leftBottom__leaf {
+  position: absolute;
+  bottom: 0px;
+  left: -75px;
+  background-image: url("./sendingServicesImg/kisspng-arecaceae-palm-branch-palm-leaf-manuscript-clip-ar-palm-tr-ecirc-5b36a80970ba30.1052651015303086174618.png");
+  width: 175px;
+  height: 175px;
+  object-fit: contain;
+  background-size: 100%;
+  background-repeat: no-repeat;
+  transform: rotate(70deg);
+}
+@media only screen and (max-width: 1280px) {
+  .SendingServices-items {
+    gap: 0;
+  }
+  .sendingServices__right__leaf {
+    width: 170px;
+    height: 158px;
+  }
+  .sendingServices__right__Strawberries {
+    top: 75px;
+    right: 0;
+    width: 80px;
+    height: 105px;
+  }
+  .SendingServices-img img {
+    width: 350px;
+    height: 470px;
+  }
+}
+@media only screen and (max-width: 991px) {
+  .SendingServices-Description__title {
+    font-size: 1.7rem;
+  }
+  .SendingServices-Description__text {
+    width: 303px;
+    font-size: 0.9rem;
+  }
+  .SendingServices-img img {
+    width: 300px;
+    height: 400px;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .SendingServices-items {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+  }
+  .SendingServices-Description__text {
+    width: 500px;
+  }
+  .SendingServices-Description__location {
+    margin-top: 28px;
+  }
+  .sendingServices__right__leaf {
+    width: 17.5%;
+  }
+  .sendingServices__right__Strawberries {
+    width: 9%;
+    height: 100%;
+    top: 45px;
+  }
+  .sendingServices__leftBottom__leaf {
+    width: 18%;
+    bottom: 130px;
+  }
+}
+@media only screen and (max-width: 600px) {
+  .SendingServices {
+    margin: 0px 0 0px 0;
+  }
+  .sendingServices__right__leaf,
+  .sendingServices__right__Strawberries,
+  .sendingServices__leftBottom__leaf {
+    display: none;
+  }
+  .SendingServices-Description__text {
+    width: 90%;
+    height: 100%;
+  }
+  .SendingServices-img img {
+    height: 350px;
+}
+}
+@media only screen and (max-width: 400px) {
+  .SendingServices-Description__text {
+    width: 95%;
+    height: 100%;
+  }
+  .SendingServices-img img {
+    width: 270px;
+    height: 310px;
+}
+}

@@ -1,0 +1,518 @@
+.product {
+  display: flex;
+  margin-top: 105px;
+  gap: 30px;
+}
+.product__show {
+  position: relative;
+  width: 70%;
+  background-color: var(--background-box);
+  flex: 4;
+  border-radius: 30px;
+  padding: 24px 30px 10px 30px;
+}
+.product__box {
+  display: flex;
+  gap: 50px;
+}
+.product__box___img {
+  margin-top: auto;
+  margin-bottom: auto;
+  z-index: 999;
+}
+.product__box___img img {
+  width: 300px;
+  height: 300px;
+}
+.product__box___information___name {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #1a3e3e;
+  --light-pos-x: 1;
+  --light-pos-y: -1;
+  --rim-size: 0.02ch;
+  --shadow-offset: 0.2ch;
+  --shadow-blur: 0.1ch;
+  text-shadow: calc(max(var(--rim-size), 1px) * var(--light-pos-x))
+      calc(max(var(--rim-size), 1px) * var(--light-pos-y))
+      var(--color-textWhite),
+    calc(max(var(--rim-size), 1px) * var(--light-pos-x) * -1)
+      calc(max(var(--rim-size), 1px) * var(--light-pos-y) * -1)
+      var(--color-textWhite),
+    calc(var(--shadow-offset) * var(--light-pos-x) * -1)
+      calc(var(--shadow-offset) * var(--light-pos-y) * -1) var(--shadow-blur)
+      var(--hsla3);
+}
+.product__box___information___description {
+  width: 85%;
+  line-height: 24px;
+  margin-top: 10px;
+  color: var(--color-text-light-dark);
+}
+.product__box___information__size {
+  margin-top: 20px;
+}
+.product__box___information__size p {
+  font-size: 14px;
+  font-weight: bold;
+  color: var(--border-navbar);
+}
+.product__box___information__size___btn {
+  margin-top: 10px;
+}
+.product__box___information__size___btn button {
+  border: 2px dotted var(--border-pro-size);
+  color: var(--color-text);
+  border-radius: 30px;
+  padding: 9px 14px;
+  margin-left: 13px;
+  background-color: inherit;
+  font-size: 13px;
+}
+.product__box___information__size___btn button:nth-child(1) {
+  border: none;
+  filter: drop-shadow(0 5px 10px var(--color-textWhite));
+  background-color: var(--color-text);
+  color: var(--background-color-body);
+  padding: 10px 15px;
+}
+.product__box___information__buildFood {
+  margin-top: 30px;
+}
+.product__box___information__buildFood p {
+  font-size: 14px;
+  font-weight: bold;
+  color: var(--border-navbar);
+}
+.product__box___information__buildFood___img {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+.product__box___information__buildFood___img div {
+  padding: 4px 17px;
+  border: 2px dotted var(--border-pro-size);
+  border-radius: 18px;
+}
+.product__box___information__buildFood___img___div {
+  width: 100px;
+  height: 76px;
+  text-align: center;
+}
+.product__box___information__buildFood___img___div:nth-child(1) img {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+}
+.product__box___information__buildFood___img___div:nth-child(2) img {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+}
+.product__box___information__buildFood___img___div:nth-child(3) img {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+}
+/*  */
+.checkbox-wrapper-31:hover .check {
+  stroke-dashoffset: 0;
+}
+
+.checkbox-wrapper-31 {
+  padding: 0 !important;
+  border: none !important;
+  position: absolute;
+  width: 21px;
+  height: 21px;
+  margin-right: 18px;
+  margin-top: -7px;
+}
+.product__box___information__buildFood___img___div:nth-child(2)
+  .checkbox-wrapper-31 {
+  margin-top: 3px;
+}
+.checkbox-wrapper-31 .background {
+  fill: var(--color-text);
+  -webkit-transition: ease all 0.6s;
+}
+.checkbox-wrapper-31 .stroke {
+  fill: none;
+  stroke: var(--background-color-body);
+  stroke-miterlimit: 10;
+  stroke-width: 2px;
+  stroke-dashoffset: 100;
+  stroke-dasharray: 100;
+  transition: ease all 0.6s;
+  -webkit-transition: ease all 0.6s;
+}
+.checkbox-wrapper-31 .check {
+  fill: none;
+  stroke: var(--background-color-body);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2px;
+  stroke-dashoffset: 22;
+  stroke-dasharray: 22;
+  transition: ease all 0.6s;
+  -webkit-transition: ease all 0.6s;
+}
+.checkbox-wrapper-31 input[type="checkbox"] {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  left: 0;
+  top: 0;
+  margin: 0;
+  opacity: 0;
+  -appearance: none;
+  -webkit-appearance: none;
+}
+.checkbox-wrapper-31 input[type="checkbox"]:hover {
+  cursor: pointer;
+}
+.checkbox-wrapper-31 input[type="checkbox"] + svg .stroke {
+  stroke-dashoffset: 0;
+}
+.checkbox-wrapper-31 input[type="checkbox"] + svg .check {
+  stroke-dashoffset: 0;
+}
+.checkbox-wrapper-31 input[type="checkbox"]:checked + svg .background {
+  fill: #ccc;
+}
+.checkbox-wrapper-31 input[type="checkbox"]:checked + svg .stroke {
+  stroke-dashoffset: 100;
+}
+.checkbox-wrapper-31 input[type="checkbox"]:checked + svg .check {
+  stroke-dashoffset: 23;
+}
+/*  */
+.product__box___information__addToCart__deliveryTime {
+  display: flex;
+  margin-top: 36px;
+  align-items: center;
+  gap: 20px;
+}
+.product__box___information__deliveryTime {
+  display: flex;
+  align-items: center;
+  background-color: var(--background-color-very-dark);
+  color: var(--background-color-dark);
+  font-weight: bold;
+  padding: 9px 12px;
+  font-size: 14px;
+  border-radius: 30px;
+}
+.product__box___information__deliveryTime__icon {
+  width: 20px;
+  height: 20px;
+  margin-left: 5px;
+  margin-top: -3px;
+}
+.product__box___information__addToCart {
+  width: 316px;
+  display: flex;
+  gap: 20px;
+  padding: 4px;
+  border-radius: 30px;
+  align-items: center;
+  justify-content: center;
+  font-weight: var(--font-weight-pro);
+  filter: drop-shadow(0 5px 10px var(--color-textWhite));
+  background-color: var(--color-text);
+  color: var(--background-color-body);
+}
+.product__box___information__addToCart button {
+  padding: 9px 14px;
+  text-wrap: nowrap;
+  cursor: pointer;
+  color: var(--background-color-body);
+  border-radius: 30px;
+  border: 1px solid var(--border-pro-btn);
+  background-color: inherit;
+  background-color: var(--background-pro-btn);
+  font-size: 12.5px;
+}
+.product__box___information__addToCart button:hover {
+  border-color: rgb(109, 108, 108);
+}
+.vertical {
+  border-left: 1px solid rgb(81, 81, 81);
+  height: 26px;
+}
+.product__box___information__addToCart p {
+  text-wrap: nowrap;
+  font-size: 13px;
+}
+/*-----------------------------------------start prodyct comments -------------------------------------------------------*/
+.product__comments {
+  flex: 1;
+  border-radius: 30px;
+  padding: 20px 18px;
+  background-color: var(--background-box);
+}
+.product__comments___title {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.product__comments___title___icon {
+  width: 22px;
+  height: 22px;
+  color: var(--border-pro-btn);
+  margin-top: -2px;
+  margin-left: 3px;
+}
+.product__comments___title___name {
+  width: 85px;
+  font-size: 15px;
+  font-weight: bold;
+  color: var(--color-text);
+}
+.product__comments___title___cont {
+  padding: 7px 10px;
+  border-radius: 50%;
+  background-color: var(--box-background-light);
+  font-weight: var(--font-weight-pro);
+  font-size: 13px;
+  color: #414040;
+}
+.product__comments___star__view {
+  display: flex;
+  align-items: center;
+  margin-top: 4px;
+  margin-right: 36px;
+}
+.product__comments___star span,
+.product__comments___view span {
+  font-size: 13px;
+  color: var(--color-text-light);
+}
+.product__comments___view {
+  margin-right: 9px;
+  color: var(--color-text-light);
+}
+.product__comments___view__icon {
+  margin-bottom: -3px;
+  margin-right: 3px;
+}
+.product__comments___box {
+  margin-top: 10px;
+  border: 1px solid var(--border-color-comment);
+  border-radius: 18px;
+  padding: 9px 12px;
+}
+.product__comments___box___header___name___icon {
+  color: var(--color-text);
+}
+.product__comments___box___header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.product__comments___box___header div {
+  display: flex;
+  align-items: center;
+}
+.product__comments___box___header___img {
+  width: 28px;
+  height: 28px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+.product__comments___box___header___name {
+  margin-right: 3px;
+  font-size: 13.5px;
+  font-weight: bold;
+  color: var(--background-pro-btn);
+}
+.product__comments___box___main p {
+  width: 210px;
+  margin-top: 6px;
+  font-size: 13px;
+  line-height: 20px;
+  color: var(--color-text-footer);
+}
+.product__comments___box___footer {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+  font-size: 12px;
+  color: var(--color-text-light);
+}
+.product__comments___box___footer___icon {
+  font-size: 14px;
+  margin-bottom: -3px;
+}
+.product__comments__sendComment {
+  position: relative;
+}
+.product__comments__sendComment input {
+  width: 100%;
+  padding: 6px 4px;
+  margin-top: 10px;
+  border-radius: 30px;
+  outline: none;
+  border: 2px solid var(--color-text-dark2);
+  background-color: var(--btn-background-btn-pro);
+}
+.product__comments__sendComment input::placeholder {
+  font-size: 14px;
+  color: var(--color-text-light);
+}
+.product__comments__sendComment___icon {
+  position: absolute;
+  top: 12px;
+  left: 8px;
+  width: 35px;
+  height: 35px;
+  cursor: pointer;
+  color: var(--color-text);
+}
+/*  */
+.product__plantTop {
+  position: absolute;
+  background-image: url("./f1a2354e5cfbaf5246b80f35a3e0a05d.png");
+  top: 20px;
+  right: 40px;
+  width: 140px;
+  height: 140px;
+  background-repeat: no-repeat;
+  background-size: 100%;
+  object-fit: contain;
+  z-index: 102;
+  transform: rotate(10deg);
+}
+.product__plantBottom {
+  position: absolute;
+  background-image: url("./f1a2354e5cfbaf5246b80f35a3e0a05d.png");
+  bottom: 203px;
+  right: 170px;
+  width: 140px;
+  height: 140px;
+  background-repeat: no-repeat;
+  background-size: 100%;
+  object-fit: contain;
+  z-index: 102;
+  transform: rotate(190deg);
+}
+/*____________________________________________________start responsive css product page___________________________________________________________*/
+@media only screen and (max-width: 1480px) {
+  .product__box___img img {
+    width: 250px;
+    height: 250px;
+  }
+  .product__plantTop {
+    top: 50px;
+    right: 40px;
+    width: 120px;
+    height: 120px;
+  }
+  .product__plantBottom {
+    bottom: 230px;
+    right: 130px;
+    width: 140px;
+    height: 140px;
+  }
+  .product__box___information__addToCart {
+    width: 265px;
+    gap: 6px;
+    padding: 3px;
+  }
+  .product__box___information__deliveryTime {
+    font-size: 13px;
+  }
+}
+@media only screen and (max-width: 1120px) {
+  .product__show {
+    padding: 24px 10px 10px 10px;
+  }
+  .product__box {
+    gap: 15px;
+  }
+  .product__box___img img {
+    width: 220px;
+    height: 220px;
+  }
+  .product__plantTop {
+    top: 70px;
+    right: 20px;
+    width: 110px;
+    height: 110px;
+  }
+  .product__box___information__deliveryTime {
+    font-size: 12px;
+    padding: 9px 7px;
+  }
+  .product__plantBottom {
+    bottom: 255px;
+    right: 100px;
+    width: 120px;
+    height: 120px;
+  }
+  .product__box___information__addToCart {
+    width: 244px;
+  }
+  .product__box___information__addToCart__deliveryTime {
+    gap: 7px;
+  }
+}
+@media only screen and (max-width: 896px) {
+  .product {
+    display: flex;
+    flex-direction: column;
+  }
+  .product__show {
+    width: 100%;
+  }
+  .product__box {
+    gap: 30px;
+  }
+  .product__box___information__addToCart__deliveryTime {
+    gap: 20px;
+  }
+}
+@media only screen and (max-width: 600px) {
+  .product__box {
+    flex-direction: column;
+  }
+  .product__box___img {
+    text-align: center;
+  }
+  .product__plantTop {
+    top: 5px;
+    right: 27%;
+    transform: rotate(5deg);
+  }
+  .product__plantBottom {
+    top: 155px;
+    right: 45%;
+    transform: rotate(187deg);
+  }
+  .product__box___information___name {
+    font-size: 1.5rem;
+    font-weight: bold;
+  }
+  .product__box___information___description {
+    width: 85%;
+    font-size: 15px;
+  }
+  .product__box___information__buildFood___img___div {
+    width: 86px;
+  }
+  .product__box___information__buildFood___img div {
+    padding: 4px 12px;
+  }
+  .product__box___information__deliveryTime {
+    font-size: 10px;
+    padding: 7px 7px;
+  }
+  .product__box___information__deliveryTime__icon {
+    width: 16px;
+    height: 16px;
+  }
+  .product__box___information__addToCart__deliveryTime {
+    gap: 9px;
+  }
+}
+/*  */

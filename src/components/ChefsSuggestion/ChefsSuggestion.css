@@ -1,0 +1,153 @@
+.ChefsSuggestion {
+  margin: 110px 0;
+  position: relative;
+  overflow: hidden;
+}
+.ChefsSuggestion-title{
+  display: flex;
+  margin-top: 3px;
+  margin-bottom: 14px;
+  margin-right: 16px;
+  color: var(--color-text-dark2);
+  font-weight: bold;
+  font-size: 1.4rem;
+}
+.ChefsSuggestion-title img{
+  width: 30px;
+  margin-bottom: -12px;
+  object-fit: contain;
+}
+.ChefsSuggestion-boxes {
+  display: flex;
+  justify-content: space-between;
+  cursor: grab;
+}
+.ChefsSuggestion-boxes:active {
+  cursor: grabbing;
+}
+#ChefsSuggestion-swiper {
+  padding-right: 10px;
+  padding-left: 14px;
+}
+.ChefsSuggestion-box {
+  width: 160px;
+  text-align: center;
+  box-shadow: 1px 2px 12px 0 var(--box-sahdow-chef);
+  background-color: var(--background-box);
+  padding: 12px;
+  border-radius: 32px;
+  margin: 70px 0;
+}
+.ChefsSuggestion-box img {
+  width: 140px;
+  height: 140px;
+  margin-top: -75px;
+}
+.ChefsSuggestion-box__name {
+  margin-top: 12px;
+  color: var(--color-text);
+}
+.ChefsSuggestion-box__text {
+  margin-top: 10px;
+  color: rgb(93, 93, 93);
+  color: var(--color-text-light);
+  font-size: 14px;
+}
+.ChefsSuggestion-box__PriceAndShoppingCart {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  margin: 18px 0 6px 0;
+}
+.ChefsSuggestion-box__PriceAndShoppingCart p {
+  font-size: 14px;
+  color: var(--color-text-dark2);
+  font-weight: bold;
+  margin-bottom: -7px;
+}
+.ChefsSuggestion-box__PriceAndShoppingCart div {
+  background-color: var(--background-color-light);
+  filter: drop-shadow(0 5px 10px var(--color-textWhite));
+  padding: 5px 8px 6px 5px;
+  border-radius: 16px 5px 32px 9px;
+  cursor: pointer;
+}
+.ChefsSuggestion-box__PriceAndShoppingCart__icon {
+  font-size: 1.2rem;
+  color: var(--background-box);
+}
+/* start  icons swiper  */
+.swiper-button-next,
+.swiper-button-prev {
+  background-position: center;
+  background-size: 30px;
+  background-repeat: no-repeat;
+  padding: 8px 16px;
+}
+
+.swiper-button-prev {
+  background-image: url("./ChefsSuggestionImg/right-arrow.png");
+}
+
+.swiper-button-next {
+  background-image: url("./ChefsSuggestionImg/left-arrow.png");
+}
+.remove-swiper-button-prev{
+  display: none;
+}
+.show-swiper-button-prev{
+  display: block;
+}
+
+.swiper-button-next::after,
+.swiper-button-prev::after {
+  content: "" !important;
+}
+  
+
+.swiper-pagination-bullet{
+  width: 30px;
+  height: 30px;
+}
+/* Finish icons swiper  */
+.ChefsSuggestion__right__leaf{
+  position: absolute;
+  background-image: url('./ChefsSuggestionImg/kisspng-arecaceae-palm-branch-palm-leaf-manuscript-clip-ar-palm-tr-ecirc-5b36a80970ba30.1052651015303086174618.png');
+  width: 170px;
+  height: 170px;
+  bottom: 0;
+  right: -80px;
+  background-size: 100%;
+  object-fit: contain;
+}
+
+
+@media only screen and (max-width: 1200px) {
+  .ChefsSuggestion-box {
+    width: 146px;
+    padding: 4px;
+}  
+.ChefsSuggestion-box img {
+  width: 127px;
+  height: 127px;
+}
+}
+@media only screen and (max-width: 991px) {
+  .ChefsSuggestion__right__leaf {
+    width: 13%;
+    height: 120px;
+}
+}
+@media only screen and (max-width: 600px) {
+  .ChefsSuggestion {
+    margin: -60px 0;
+  }
+  .ChefsSuggestion__right__leaf {
+   display: none;
+}
+.ChefsSuggestion-box img {
+  width: 120px;
+  height: 120px;
+}
+}

@@ -1,0 +1,96 @@
+.container-signup {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  height: 100vh;
+}
+.wrapper-signup {
+  width: 100%;
+  max-width: 450px;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  background-color: var(--background-box);
+
+  border-radius: 10px;
+  padding: 10px 30px;
+}
+.signup-img__brand,
+.signup__login {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.login__brand {
+  letter-spacing: 4px;
+  background: var(--background-brand);
+  color: transparent;
+  background-clip: text;
+  font-size: 1.8rem;
+  margin-bottom: -10px;
+  padding-top: 7px;
+  font-weight: bold;
+  text-shadow: var(--text-shadow-brand);
+}
+.signup-img__brand img {
+  width: 120px;
+}
+.signup {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  padding: 5px 0;
+}
+.signup__title {
+  font-size: 20px;
+  color: var(--color-text);
+  margin-top: 12px;
+}
+.signup input {
+  width: 100%;
+  text-align: right;
+  padding-right: 10px;
+  border: 1px solid var(--border-pro-size);
+  background-color: var(--background-color-body);
+  color: var(--color-text);
+  border-radius: 10px;
+  height: 50px;
+  font-size: 14px;
+  outline: none;
+}
+.signup input::placeholder {
+  color: var(--color-text-light-dark);
+}
+.signup__input__password {
+  -webkit-text-security: disc !important;
+  padding-block: 2px !important;
+  padding-inline: 3px !important;
+}
+.signup__input__phone {
+  text-align: left;
+}
+.signup__input__phone::placeholder {
+  text-align: right;
+}
+.signup__btn {
+  border: none;
+  padding: 17px 0;
+  border-radius: 10px;
+  filter: drop-shadow(0 5px 10px var(--color-textWhite));
+  background-color: var(--background-color-light);
+  color: var(--background-color-body);
+  cursor: pointer;
+}
+.container-signup .signup {
+  font-size: 15px;
+  color: var(--color-text-footer);
+}
+.container-signup .check {
+  font-size: 14px;
+  color: var(--color-text-dark2);
+  font-weight: bold;
+  margin-right: 4px;
+}
+.container-signup .check:hover {
+  cursor: pointer;
+  text-decoration: underline;
+}

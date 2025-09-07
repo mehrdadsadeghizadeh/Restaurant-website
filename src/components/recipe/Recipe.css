@@ -1,0 +1,338 @@
+.Recipe {
+  margin: 110px 0;
+  position: relative;
+  overflow: hidden;
+}
+.Recipe-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.Recipe-title p {
+  font-size: 1.4rem;
+  margin-right: 7px;
+  color: var(--color-text-dark2);
+  font-weight: bold;
+}
+.Recipe-search input {
+  width: 250px;
+  border: 1px solid var(--border-navbar);
+  color: var(--border-navbar);
+  background-color: transparent;
+  border-radius: 20px;
+  padding: 6px 9px;
+  font-size: 14px;
+  outline: none;
+  transition: all 0.2s;
+}
+.Recipe-search input:focus {
+  border: none;
+  border-radius: 1px;
+  border-bottom: 1px solid var(--border-navbar);
+}
+.Recipe-search__icon {
+  position: absolute;
+  color: var(--border-navbar);
+  font-size: 1.3rem;
+  margin-top: 7px;
+  margin-right: -28px;
+}
+input[type="search"]::-webkit-search-cancel-button {
+  -webkit-appearance: none;
+}
+.Recipe-search input::placeholder {
+  color: var(--border-navbar);
+}
+.Recipe-search__select {
+  margin-right: 28px;
+  border-radius: 20px;
+  padding: 4px 5px 4px 2px;
+  border: none;
+  background-color: #fce4ec;
+  background-color: var(--background-color-very-bright);
+  color: var(--color-text-dark2);
+  font-weight: bold;
+  outline: none;
+  cursor: pointer;
+  font-size: 14px;
+}
+.Recipe-sections {
+  height: 305px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 25px;
+}
+.Recipe-sections__category {
+  display: flex;
+  flex-direction: column;
+  height: 90%;
+  justify-content: space-between;
+}
+.Recipe-sections__category__item {
+  width: 130px;
+  display: flex;
+  justify-content: start;
+  gap: 10px;
+  padding: 5px 12px;
+  align-items: center;
+  border: 1px solid var(--border-navbar);
+  color: var(--color-text-light-dark);
+  border-radius: 20px;
+  font-size: 14px;
+  cursor: pointer;
+}
+.Recipe-sections__categore__item__icon {
+  font-size: 1.7rem;
+  background-color: var(--TopFoods-background-1);
+  color: white;
+  border-radius: 50%;
+  padding: 3px;
+}
+.Recipe-sections__category__item:nth-child(1) {
+  border: 1px solid var(--background-color-light);
+  filter: drop-shadow(0 5px 10px var(--color-textWhite));
+  background-color: var(--background-color-light);
+  color: var(--background-color-body);
+}
+.Recipe-sections__category__item:nth-child(1)
+  .Recipe-sections__categore__item__icon {
+  background-color: var(--background-color-body);
+  color: var(--background-color-light);
+}
+.Recipe-sections__imgFood {
+  width: 540px;
+  height: 288px;
+  margin-left: 60px;
+}
+.Recipe-sections__imgFood img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 30px;
+}
+.Recipe-sections__boxes__box {
+  width: 400px;
+  height: 140px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--recipe-background-box);
+  border-radius: 30px;
+  margin-top: 12px;
+}
+.Recipe-sections__box__leafBox1 {
+  background-image: url("./recipeImg/729d7300192deef513d02e3be5590454.png");
+  position: absolute;
+  width: 25px;
+  height: 25px;
+  background-repeat: no-repeat;
+  background-size: 100%;
+  left: 178px;
+  margin-top: -65px;
+}
+.Recipe-sections__box__leafBox2 {
+  background-image: url("./recipeImg/kisspng-leaf-plant-stem-basil-5ac07319172e85.554529781522561817095.png");
+  position: absolute;
+  width: 136px;
+  height: 136px;
+  background-repeat: no-repeat;
+  background-size: 100%;
+  left: 115px;
+  margin-top: 42px;
+}
+.Recipe-sections__boxes__box div {
+  margin-right: 30px;
+}
+.Recipe-sections__boxes__box img {
+  width: 120px;
+  height: 120px;
+  position: absolute;
+  margin-right: -65px;
+}
+.Recipe-sections__boxes__box__name {
+  margin-right: 60px;
+  color: white;
+}
+.Recipe-sections__boxes__box__description {
+  display: flex;
+  align-items: center;
+  margin-top: 16px;
+}
+.Recipe-sections__boxes__box__description__item p:nth-child(1) {
+  font-size: 14px;
+  color: #fce4ec;
+}
+.Recipe-sections__boxes__box__description__item p:nth-child(2) {
+  font-size: 14px;
+  color: white;
+  margin-top: 7px;
+}
+.Recipe-sections__boxes__box__VerticalLight {
+  width: 40px;
+  height: 40px;
+  color: #d7cccf;
+  margin-right: 20px;
+}
+.Recipe-sections__boxes__box__IoIosContact {
+  width: 23px;
+  height: 23px;
+  color: white;
+  margin-bottom: -5px;
+}
+.Recipe-sections__boxes__box__description__item:nth-child(2) {
+  margin-left: 6px;
+}
+.recipeImg__left__Strawberries {
+  position: absolute;
+  background-image: url("./recipeImg/aw1t26l86.png");
+  top: 0;
+  left: -50px;
+  width: 140px;
+  height: 140px;
+  background-repeat: no-repeat;
+  background-size: 100%;
+  object-fit: contain;
+  transform: rotate(-15deg);
+}
+.Recipe-search__select__foods {
+  display: none;
+}
+@media only screen and (max-width: 1200px) {
+  .Recipe-sections__boxes__box {
+    width: 342px;
+  }
+  .Recipe-sections__boxes__box div {
+    margin-right: 22px;
+  }
+  .Recipe-sections__category {
+    margin-left: 6px;
+  }
+}
+@media only screen and (max-width: 991px) {
+  .Recipe-sections__category {
+    margin-left: 0;
+    display: none;
+  }
+  .Recipe-search__select__foods {
+    display: block;
+  }
+  .Recipe-search {
+    display: flex;
+  }
+  .Recipe-search__icon {
+    margin-right: 220px;
+  }
+  .Recipe-sections__box__leafBox1 {
+    left: 70px;
+  }
+  .Recipe-sections__box__leafBox2 {
+    left: 20px;
+  }
+  .recipeImg__left__Strawberries {
+    top: 28px;
+    width: 14%;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .Recipe-sections {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .Recipe-title p {
+    display: none;
+  }
+  .Recipe-title {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .Recipe-sections__boxes__box {
+    display: inline-block;
+    width: 90%;
+    margin-right: 30px;
+    margin-top: 15px;
+  }
+  .Recipe-sections__boxes__box img {
+    margin-right: -22px;
+  }
+  .Recipe-sections__boxes__box div {
+    margin-right: 74px;
+    margin-top: 16px;
+  }
+  .Recipe-sections__box__leafBox1 {
+    left: 150px;
+  }
+  .Recipe-sections__box__leafBox2 {
+    left: 100px;
+  }
+  .Recipe-sections__imgFood {
+    width: 90%;
+  }
+  .Recipe-sections__imgFood img {
+    margin-right: 32px;
+  }
+}
+@media only screen and (max-width: 600px) {
+  .Recipe {
+    margin: 60px 0;
+  }
+  .recipeImg__left__Strawberries {
+    display: none;
+  }
+  .Recipe-sections__boxes__box div {
+    margin-right: 42px;
+  }
+  .Recipe-search__select {
+    margin-right: 20px;
+  }
+}
+@media only screen and (max-width: 475px) {
+  .Recipe-sections__boxes__box img {
+    width: 100px;
+    height: 100px;
+    margin-top: 16px;
+    margin-right: -36px;
+  }
+  .Recipe-sections__boxes__box div {
+    margin-right: 26px;
+  }
+  .Recipe-sections__boxes__box__description__item p:nth-child(2) {
+    font-size: 12px;
+  }
+  .Recipe-sections__boxes__box__IoIosContact {
+    width: 20px;
+    height: 20px;
+  }
+  .Recipe-sections__boxes__box__VerticalLight {
+    width: 35px;
+    height: 35px;
+    margin-right: 12px;
+    margin-bottom: -15px;
+  }
+  .Recipe-sections__box__leafBox1 {
+    left: 78px;
+  }
+  .Recipe-sections__box__leafBox2 {
+    left: 24px;
+  }
+  .Recipe-search__select {
+    margin-right: 4px;
+    padding: 3px 3px 3px 2px;
+    font-size: 12px;
+  }
+  .Recipe-search input {
+    width: 100%;
+    padding: 7px 10px;
+    font-size: 13px;
+    padding-left: 45px;
+  }
+  .Recipe-search__icon {
+    display: none;
+  }
+  .Recipe-search input::placeholder {
+    text-align: right;
+  }
+}

@@ -1,0 +1,105 @@
+.product__PopularFoods {
+  margin-top: 50px;
+  margin-right: 25px;
+}
+.product__PopularFoods___title {
+  font-size: 16px;
+  font-weight: bold;
+  color: var(--background-pro-btn);
+}
+.product__PopularFoods___boxs {
+  display: flex;
+  gap: 10px;
+  justify-content: space-evenly;
+  margin-top: -20px;
+}
+.product__PopularFoods___box {
+  width: 270px;
+  height: 110px;
+  position: relative;
+  padding: 2px 9px;
+  padding-left: 48px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  cursor: grab;
+  margin-top: 20px;
+  border: 2px dotted var(--border-pro-size);
+  border-radius: 18px;
+}
+.product__PopularFoods___box:active {
+  cursor: grabbing;
+}
+.product__PopularFoods___box___img img {
+  width: 100px;
+  height: 100px;
+}
+.product__PopularFoods___box___informetinProduct {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+}
+.product__PopularFoods___box___informetinProduct___name {
+  font-size: 14px;
+  font-weight: bold;
+  color: var(--color-text);
+}
+.product__PopularFoods___box___informetinProduct___star {
+  margin-top: 6px;
+  font-size: 14px;
+  color: var(--color-Menu__list);
+}
+.product__PopularFoods__box___informetinProduct__price {
+  font-size: 13px;
+  font-weight: bold;
+  color: var(--color-text-dark2);
+}
+.product__PopularFoods___boxs___iconParent {
+  position: absolute;
+  bottom: 7px;
+  left: 7px;
+  filter: drop-shadow(0 5px 10px var(--color-textWhite));
+  background-color: var(--background-color-light);
+  padding: 4px 6px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+.product__PopularFoods___boxs___icon {
+  color: var(--background-box);
+  margin-bottom: -2px;
+}
+.product__PopularFoods___boxs .swiper-wrapper {
+  box-sizing: border-box;
+  padding-top: 20px;
+}
+.product__PopularFoods___boxs .swiper-button-prev {
+  top: 15px;
+  right: 89% !important;
+}
+.product__PopularFoods___boxs .swiper-button-next {
+  top: 15px;
+  left: 3% !important;
+}
+.product__PopularFoods___boxs #ChefsSuggestion-swiper {
+  padding-right: 0;
+  padding-left: 28px;
+}
+@media only screen and (max-width: 1483px) {
+  .product__PopularFoods___boxs .swiper-button-prev {
+    right: 87% !important;
+  }
+  .product__PopularFoods___boxs .swiper-button-next {
+    left: 2% !important;
+  }
+}
+@media only screen and (max-width: 600px) {
+  .product__PopularFoods___boxs .swiper-button-prev {
+    right: 80% !important;
+  }
+}
+@media only screen and (max-width: 430px) {
+  .product__PopularFoods___boxs .swiper-button-prev {
+    right: 74% !important;
+  }
+}

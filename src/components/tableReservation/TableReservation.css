@@ -1,0 +1,178 @@
+.TableReservation {
+  /* margin: 190px 0 0 0; */
+}
+.TableReservation-sections {
+  width: 100%;
+  height: 340px;
+  margin: 170px 0 0 0;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  background-color: var(--background-box2);
+  border-radius: 30px;
+}
+.TableReservation-sections__Description {
+  padding: 40px;
+  padding-bottom: 13px;
+  color: white;
+}
+.TableReservation-sections__Description > div {
+  margin-bottom: 26px;
+}
+.TableReservation-sections__Description__name {
+  padding: 6px 15px;
+  display: inline-block;
+  border-radius: 30px;
+  font-weight: bold;
+  background-color: var(--TableReservation-green-light);
+  color: var(--TableReservation-green-dark);
+}
+.TableReservation-sections__Description__title {
+  font-size: 2rem;
+}
+.TableReservation-sections__Description__leafBehindSections {
+  background-image: url("./tableReservationImg/4346aff3c53327ca00f529ad7fb2407a.png");
+  position: absolute;
+  width: 30px;
+  height: 30px;
+  margin-top: -55px;
+  margin-right: 210px;
+  background-repeat: no-repeat;
+  background-size: 100%;
+}
+.TableReservation-sections__Description__text {
+  font-size: 14px;
+  color: aliceblue;
+}
+.TableReservation-sections__Description input {
+  width: 240px;
+  padding: 7px 7px;
+  direction: ltr;
+  border: none;
+  outline: none;
+  border-radius: 30px;
+  background-color: var(--box-img-reservation);
+  color: var(--color-text-dark2);
+  font-weight: bold;
+}
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  margin: 0;
+}
+.TableReservation-sections__Description input::placeholder {
+  text-align: right;
+  font-weight: 500;
+  font-size: 15px;
+  color: var(--color-text-light-dark);
+}
+.TableReservation-sections__Description button {
+  border: none;
+  color: #1a3e3eff;
+  background-color: var(--box-reservation-btn);
+  filter: drop-shadow(0 5px 10px var(--color-filter));
+  padding: 12px 22px;
+  border-radius: 7px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  outline: none;
+}
+.TableReservation-sections img {
+  width: 440px;
+  height: 450px;
+  object-fit: cover;
+  margin-top: -110px;
+  z-index: 3;
+}
+.TableReservation__leafBehindSections {
+  background-image: url("./tableReservationImg/kisspng-image-video-gif-fern-portable-network-graphics-margarintum-bush-24lvs-silk-wedding-bouquets-5ba4fc45e44209.647321061537539141935.png");
+  position: absolute;
+  width: 240px;
+  height: 240px;
+  background-repeat: no-repeat;
+  background-size: 100%;
+  margin-top: -54px;
+  left: 38px;
+  transform: rotate(-4deg);
+  z-index: -1;
+}
+.TableReservation-sections__leafBehindImg {
+  background-image: url("./tableReservationImg/cba06b180635ae5d1dae16c04efe7f28.png");
+  position: absolute;
+  width: 250px;
+  height: 250px;
+  background-repeat: no-repeat;
+  background-size: 100%;
+  margin-left: -340px;
+  margin-bottom: -230px;
+  transform: rotate(30deg);
+  z-index: 1;
+}
+.TableReservation-sections__Description__onion {
+  background-image: url("./tableReservationImg/f98436c36891a775dcecd3e964f21343.png");
+  position: absolute;
+  width: 28px;
+  height: 28px;
+  background-repeat: no-repeat;
+  background-size: 100%;
+  margin-top: 218px;
+  left: 180px;
+}
+@media only screen and (max-width: 991px) {
+  .TableReservation-sections__Description {
+    padding: 40px 8px;
+    padding-bottom: 13px;
+    color: white;
+  }
+  .TableReservation-sections__Description__title {
+    font-size: 1.5rem;
+  }
+  .TableReservation-sections img {
+    width: 400px;
+    height: 409px;
+  }
+  .TableReservation-sections {
+    height: 300px;
+  }
+  .TableReservation-sections__Description__leafBehindSections {
+    margin-top: -31px;
+  }
+  .TableReservation-sections__leafBehindImg {
+    margin-left: -320px;
+    margin-bottom: -180px;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .TableReservation-sections {
+    margin: 200px 0 0 0;
+  }
+  .TableReservation-sections img {
+    display: none;
+  }
+  .TableReservation-sections__leafBehindImg {
+    display: none;
+  }
+  .TableReservation-sections {
+    width: 90%;
+    justify-content: center;
+    margin-right: auto;
+    margin-left: auto;
+  }
+  .TableReservation-sections__Description__leafBehindSections {
+    margin-right: 84px;
+  }
+}
+@media only screen and (max-width: 400px) {
+  .TableReservation-sections__Description__title {
+    font-size: 1.3rem;
+  }
+  .TableReservation-sections__Description__text {
+    font-size: 10px;
+  }
+  .TableReservation-sections {
+    width: 95%;
+  }
+}

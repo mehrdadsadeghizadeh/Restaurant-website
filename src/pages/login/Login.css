@@ -1,0 +1,136 @@
+.container-login {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  height: 100vh;
+}
+.wrapper-login {
+  width: 100%;
+  max-width: 450px;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  background-color: var(--background-box);
+  border-radius: 10px;
+  padding: 25px 30px;
+}
+.login-img__brand,
+.login__signup {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.login__brand {
+  letter-spacing: 4px;
+  background: var(--background-brand);
+  color: transparent;
+  background-clip: text;
+  font-size: 1.8rem;
+  font-weight: bold;
+  text-shadow: var(--text-shadow-brand);
+}
+.login-img__brand img {
+  width: 120px;
+}
+.signup__login,
+.login__signup {
+  padding-top: 25px;
+}
+.login {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  color: var(--color-text-footer);
+}
+
+.login__title {
+  font-size: 20px;
+  color: var(--color-text);
+  margin-top: 12px;
+}
+.login__input__phone {
+  text-align: left;
+}
+.login__input__phone::placeholder {
+  text-align: right;
+}
+.login input {
+  width: 100%;
+  padding-right: 10px;
+  border: 1px solid var(--border-pro-size);
+  background-color: var(--background-color-body);
+  color: var(--color-text);
+  border-radius: 10px;
+  height: 50px;
+  font-size: 14px;
+  outline: none;
+}
+.login input::placeholder {
+  color: var(--color-text-light-dark);
+}
+.login-form__password-input {
+  -webkit-text-security: disc !important;
+  padding-block: 2px !important;
+  padding-inline: 3px !important;
+}
+.login__btn {
+  border: none;
+  padding: 17px 0;
+  border-radius: 10px;
+  filter: drop-shadow(0 5px 10px var(--color-textWhite));
+  background-color: var(--background-color-light);
+  color: var(--background-color-body);
+  cursor: pointer;
+}
+.container-login .signup {
+  font-size: 15px;
+  color: var(--color-text-footer);
+}
+.container-login .check {
+  font-size: 14px;
+  color: var(--color-text-dark2);
+  font-weight: bold;
+  margin-right: 4px;
+}
+.container-login .check:hover {
+  cursor: pointer;
+  text-decoration: underline;
+}
+.backTpHome {
+  text-align: center;
+  margin-top: 14px;
+}
+/*  */
+.input-box {
+  position: relative;
+  margin: 20px 0;
+}
+.input-box input {
+  width: 100%;
+  padding: 12px 15px;
+  background: none;
+  border: none;
+  outline: none;
+  color: #00ffff;
+  font-size: 18px;
+  border-bottom: 2px solid rgba(99, 98, 98, 0.5);
+  transition: 0.4s;
+}
+.input-box input:focus {
+  border-color: #00ffff;
+  box-shadow: 0 5px 15px rgba(0, 255, 255, 0.3);
+}
+.input-box span {
+  position: absolute;
+  top: 50%;
+  left: 15px;
+  color: rgba(56, 54, 54, 0.5);
+  font-size: 16px;
+  pointer-events: none;
+  transition: 0.4s;
+  transform: translateY(-50%);
+}
+.input-box input:focus .input-box span {
+  top: 5px !important;
+  font-size: 12px !important;
+  color: #00ffff !important;
+}

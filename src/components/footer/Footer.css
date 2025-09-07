@@ -1,0 +1,151 @@
+.footer {
+  margin: 90px 0 0 0;
+  position: relative;
+  overflow: hidden;
+}
+.footer-sections {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.footer-sections-about {
+  width: 390px;
+}
+.footer-sections-about p {
+  line-height: 24px;
+  color: var(--color-text-footer);
+}
+.footer-sections-about img {
+  width: 90px;
+  height: 40px;
+  object-fit: contain;
+  margin-bottom: 14px;
+}
+.footer-brand {
+  display: inline-block;
+  cursor: pointer;
+  letter-spacing: 5px;
+  background: var(--background-brand);
+  color: transparent;
+  background-clip: text;
+  margin-bottom: 14px;
+  font-size: 1.7rem;
+  font-weight: bold;
+  text-shadow: var(--text-shadow-brand);
+}
+.footer-sections-items {
+  display: flex;
+  justify-content: left;
+  width: 100%;
+  gap: 90px;
+}
+.footer-sections-item {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.footer-sections-item h1 {
+  font-weight: bold;
+  color: var(--color-text);
+}
+.footer-sections-item p,
+.footer-sections-item a {
+  color: var(--color-text-footer);
+  cursor: pointer;
+}
+.footer-sections-item__joining input {
+  width: 100%;
+  padding: 3px 5px;
+  direction: ltr;
+  border: none;
+  outline: none;
+  border-radius: 30px;
+  color: var(--color-text-dark2);
+  border: 1px solid var(--color-text-light);
+  background-color: transparent;
+  font-weight: bold;
+}
+.footer-sections-item__joining input::placeholder {
+  text-align: right;
+  font-weight: 500;
+  font-size: 14px;
+  color: var(--color-text-light);
+}
+.footer-sections-item__joining button {
+  width: 70px;
+  font-size: 14px;
+  padding: 7px 9px;
+  background-color: var(--box-reservation-btn);
+  filter: drop-shadow(0 5px 10px var(--color-filter));
+  border: none;
+  border-radius: 9px;
+  cursor: pointer;
+}
+.footer-sections-item__joining__icons {
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  gap: 10px;
+  color: var(--color-text-footer);
+}
+.footer-sections-item__joining__icon {
+  font-size: 1.07rem;
+  cursor: pointer;
+}
+.footer-sections-item__joining__icon:hover {
+  color: var(--background-color-light);
+}
+.copyright {
+  display: flex;
+  justify-content: center;
+  margin: 90px 0 30px 0;
+  font-size: 15px;
+  color: var(--color-text-light-dark);
+}
+.footer-copyright__leaf {
+  position: absolute;
+  background-image: url("./kisspng-arecaceae-palm-branch-palm-leaf-manuscript-clip-ar-palm-tr-ecirc-5b36a80970ba30.1052651015303086174618.png");
+  width: 150px;
+  height: 150px;
+  left: -46px;
+  margin-top: -68px;
+  object-fit: contain;
+  background-size: 100%;
+  background-repeat: no-repeat;
+  transform: rotate(58deg);
+}
+.footer-copyright__Strawberries {
+  position: absolute;
+  background-image: url("./transparent-strawberry-ripe-strawberry-with-green-stems-black-background662829f5020de4.72233610.png");
+  width: 150px;
+  height: 150px;
+  right: -41px;
+  bottom: -41px;
+  object-fit: contain;
+  background-size: 100%;
+  background-repeat: no-repeat;
+  transform: rotate(48deg);
+}
+
+@media only screen and (max-width: 1240px) {
+  .footer-sections {
+    flex-wrap: wrap;
+  }
+  .footer-sections-items {
+    margin-top: 26px;
+    justify-content: right;
+  }
+}
+@media only screen and (max-width: 900px) {
+  .footer-sections-items {
+    flex-wrap: wrap;
+    gap: 60px;
+  }
+  .footer-sections-item {
+    font-size: 15px;
+  }
+  .footer-copyright__Strawberries,
+  .footer-copyright__leaf {
+    display: none;
+  }
+}

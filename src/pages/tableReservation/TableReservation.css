@@ -1,0 +1,678 @@
+.TableReservation {
+  margin-top: 110px;
+}
+.TableReservation__status {
+  margin-bottom: 30px;
+  display: flex;
+  gap: 40px;
+  border-bottom: 2px solid var(--border-bottom-reserTable) !important;
+}
+.TableReservation__status span {
+  height: 35px;
+  margin-bottom: -2px;
+  color: var(--color-text-footer);
+  font-size: 1rem;
+  cursor: pointer;
+}
+.TableReservation__status span:nth-child(1) {
+  border-bottom: 3.5px solid var(--color-text-dark2);
+  border-bottom-right-radius: 2px;
+  border-bottom-left-radius: 2px;
+  color: var(--color-text);
+}
+.TableReservation__status span::after {
+  content: " ";
+  display: block;
+  width: 0;
+  margin-top: 15.5px;
+  height: 3.5px;
+  background: var(--color-text-dark2);
+  transition: width 0.3s;
+}
+.TableReservation__status span:hover::after {
+  width: 100%;
+}
+/* --------------------------------------------------------------------------------------------------------------------------------- */
+.TableReservation__items {
+  display: flex;
+  gap: 40px;
+}
+.TableReservation__information {
+  flex: 1;
+  display: flex;
+  position: sticky;
+  top: 85px;
+  height: 74vh;
+  height: 550px;
+  padding: 18px 14px;
+  border-radius: 22px;
+  flex-direction: column;
+  gap: 38px !important;
+  background-color: var(--background-box);
+  box-shadow: 0 4px 6px 0 rgba(218, 217, 217, 0.1),
+    0 6px 10px 0 rgba(216, 216, 216, 0.1);
+}
+.TableReservation__information__title {
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: var(--color-text-dark2);
+}
+.TableReservation__information__date___title {
+  font-size: 1rem;
+  font-weight: bold;
+  color: var(--color-text-dark4);
+}
+.TableReservation__information__date___items {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 7px;
+}
+.TableReservation__information__date___item {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 52px;
+  height: 50px;
+  padding: 7px;
+  align-items: center;
+  font-size: 14px;
+  gap: 5px;
+  cursor: pointer;
+  color: var(--text-item-reser);
+  border: 2px dotted var(--border-irem-reserv);
+  margin-top: 20px;
+  border-radius: 7px;
+  transition: all 200ms ease-in;
+}
+.activeDate {
+  border: none;
+  background-color: var(--background-color-light);
+  color: var(--background-color-body);
+  font-weight: bold;
+}
+.TableReservation__information__selectionDate button {
+  margin-top: 12px;
+  padding: 7px 15px;
+  display: inline-block;
+  border-radius: 30px;
+  font-weight: bold;
+  font-size: 14px;
+  background-color: var(--background-btn-select);
+  color: var(--color-btn-select);
+  border: none;
+  outline: none;
+  cursor: pointer;
+}
+.TableReservation__information__date___item span:nth-child(2) {
+  text-wrap: nowrap;
+  font-size: 13px;
+}
+.TableReservation__information__time___title {
+  font-size: 1rem;
+  font-weight: bold;
+  color: var(--color-text-dark4);
+}
+.TableReservation__information__time___items {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+.TableReservation__information__time___item {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 55px;
+  height: 36px;
+  padding: 6px;
+  align-items: center;
+  font-size: 14px;
+  gap: 5px;
+  cursor: pointer;
+  color: var(--text-item-reser);
+  border: 2px dotted var(--border-irem-reserv);
+  margin-top: 20px;
+  border-radius: 7px;
+  transition: all 200ms ease-in;
+}
+.activeTime {
+  border: none;
+  background-color: var(--background-color-light);
+  color: var(--background-color-body);
+  font-weight: bold;
+}
+.TableReservation__information__TableSelection___title {
+  font-size: 1rem;
+  font-weight: bold;
+  color: var(--color-text-dark4);
+}
+.TableReservation__information__description {
+  display: flex;
+  margin-top: 20px;
+  font-size: 16px;
+  align-items: center;
+  gap: 10px;
+  color: #314158;
+}
+.TableReservation__information__description__items {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+.TableReservation__information__description__items span:nth-child(1) {
+  color: var(--border-irem-reserv);
+  font-size: 14px;
+}
+.TableReservation__information__description__items span:nth-child(2) {
+  color: var(--border-reserv-btn);
+  font-size: 14px;
+}
+.TableReservation__information__description___icon {
+  width: 24px;
+  height: 24px;
+  color: var(--border-reserv-btn);
+  margin-top: -2px;
+}
+.TableReservation__information__description___watchTable {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+}
+.TableReservation__information__description___watchTable span {
+  margin-top: 12px;
+  padding: 5px 15px;
+  display: inline-block;
+  border-radius: 30px;
+  font-weight: bold;
+  font-size: 14px;
+  background-color: var(--background-btn-select);
+  color: var(--color-btn-select);
+  border: none;
+  outline: none;
+  cursor: pointer;
+  display: flex;
+  gap: 14px;
+  align-items: center;
+}
+.TableReservation__information__description___watchTable___iconParent {
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  padding: 0.35rem;
+  background: var(--color-btn-select);
+  border-radius: 50%;
+  transition: all 0.3s ease-in;
+}
+.TableReservation__information__description___watchTable___iconParent
+  .TableReservation__information__description___watchTable___icon {
+  display: grid;
+  place-items: center;
+  font-size: 0.8rem;
+  color: white;
+}
+.TableReservation__information__description___watchTable___iconParent:active {
+  box-shadow: inset 10px 10px 10px rgba(0, 0, 0, 0.1),
+    inset -3px -3px 10px rgba(255, 255, 255, 0.6);
+}
+.TableReservation__information__description___watchTable___iconParent:active
+  .TableReservation__information__description___watchTable___icon {
+  color: #6ecb18;
+}
+.TableReservation__information__TableSelection___selectTable {
+  margin-top: 24px;
+  padding: 0 12px;
+  text-align: center;
+  color: var(--color-reserv-derk);
+  line-height: 28px;
+}
+.TableReservation__addbtn button {
+  width: 100%;
+  padding: 14px 9px;
+  filter: drop-shadow(0 5px 10px var(--color-textWhite));
+  background-color: var(--background-color-light);
+  color: var(--background-color-body);
+  border: none;
+  outline: none;
+  border-radius: 12px;
+  cursor: pointer;
+}
+/* ------------------------------------------------------------------------------------------------------------------------------------- */
+.TableReservation__tables___items {
+  flex: 4;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 20px;
+  align-items: center;
+}
+.TableReservation__table {
+  margin-top: 10px;
+}
+.TableReservation__tables___btn {
+  display: flex;
+  justify-content: right;
+  gap: 14px;
+}
+.TableReservation__tables___btn button {
+  padding: 12px 14px;
+  border: 1px solid var(--border-reserv-btn);
+  outline: none;
+  color: var(--border-reserv-btn);
+  border-radius: 30px;
+  line-height: 18px;
+  background-color: inherit;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 200ms ease-in;
+}
+.TableReservation__tables___btn button:hover {
+  color: var(--background-color-body);
+  background-color: var(--background-color-light);
+  border: none;
+}
+.TableReservation__tables___btn button:nth-child(1) {
+  filter: drop-shadow(0 5px 10px var(--color-textWhite));
+  background-color: var(--background-color-light);
+  color: var(--background-color-body);
+  border: none;
+}
+/* ------------------------------------------------------------------------------------------------------------ */
+.active .Table__items .Table__item {
+  background-color: #d81b60;
+  box-shadow: 0px 3px 30px 4px rgba(255, 11, 108, 0.6);
+  filter: drop-shadow(0 5px 10px var(--color-textWhite));
+  background-color: var(--background-color-light);
+  transition: all 200ms ease-in;
+}
+.active .Table__items .Table__item::before {
+  box-shadow: 0px 3px 30px 4px rgba(255, 11, 109, 0.6);
+}
+/* ------------------------------------------------------------mobile siz---------------------------------------------------------------------- */
+.TableReservation__tables___MobileMode {
+  display: none;
+}
+.TableReservation__tables___MobileMode___navBar {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 3px 0;
+  text-align: center;
+}
+.TableReservation__tables___MobileMode___navBar > span {
+  color: var(--color-textbox-light-reserv);
+  font-size: 0.85rem;
+  font-weight: bold;
+}
+.TableReservation__tables___MobileMode___navBar div {
+  display: flex;
+  gap: 12px;
+  color: var(--border-pro-btn);
+  font-size: 1.08rem;
+  font-weight: bold;
+}
+.TableReservation__tables___MobileMode___navBar__backToHome {
+  color: var(--border-pro-btn);
+  font-size: 1.02rem;
+}
+.TableReservation__tables___MobileMode___navBar___icon {
+  font-size: 1.15rem;
+  color: var(--border-pro-btn);
+}
+.TableReservation__tables___MobileMode___header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.TableReservation__tables___MobileMode___btn {
+  margin: 20px 0 0;
+  padding: 40px 10px 10px;
+  display: flex;
+  gap: 5px;
+  justify-content: center;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+.TableReservation__tables___MobileMode___btn button {
+  border: none;
+  outline: none;
+  background-color: inherit;
+  color: var(--color-textbox-vare-light-reserv);
+  font-size: 14px;
+  font-weight: bold;
+  outline-width: bold;
+  text-wrap: nowrap;
+
+  &:nth-child(1) {
+    margin-top: -2px;
+    transform: rotate(19deg);
+  }
+  &:nth-child(2) {
+    margin-top: -45px;
+    transform: rotate(12deg);
+  }
+  &:nth-child(3) {
+    margin-top: -60px;
+    color: var(--color-text-light5);
+  }
+  &:nth-child(4) {
+    margin-top: -45px;
+    transform: rotate(-12deg);
+  }
+  &:nth-child(5) {
+    margin-top: -6px;
+    transform: rotate(-24deg);
+  }
+}
+.TableReservation__tables___MobileMode___header svg {
+  margin-top: -65px;
+  margin-bottom: 18px;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+.TableReservation__tables___MobileMode___header svg path {
+  stroke: var(--background-color-light);
+}
+.TableReservation__tables___MobileMode___fourTableTop {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  gap: 10px;
+}
+.tablesCanter {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 12px;
+}
+.TableReservation__tables___MobileMode___twoTableRight {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+.TableReservation__tables___MobileMode___eightTableCenter {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+  margin-top: 20px;
+}
+.TableReservation__tables___MobileMode___twoTableLeft {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+.TableReservation__tables___MobileMode___sixTablezBootm {
+  display: flex;
+  justify-content: center;
+}
+.TableReservation__tables___MobileMode___btnAddTable,
+.TableReservation__tables___MobileMode___DateAndTimeSection___btn {
+  position: fixed;
+  bottom: 0;
+  right: 0;
+  left: 0;
+  padding: 0 0 4px 0;
+  text-align: center;
+  background-color: var(--background-color-body);
+  z-index: 999999;
+}
+.TableReservation__tables___MobileMode___btnAddTable button,
+.TableReservation__tables___MobileMode___DateAndTimeSection___btn button {
+  width: 91%;
+  padding: 16px 7px;
+  filter: drop-shadow(0 5px 10px var(--color-textWhite));
+  background-color: var(--background-color-light);
+  color: var(--background-color-body);
+  border-radius: 12px;
+  border: none;
+  outline: none;
+}
+/* ----------------------------------------------------------------------------------------------------------------------------------- */
+.TableReservation__tables___MobileMode___DateAndTimeSection {
+  display: none;
+}
+.TableReservation__tables___MobileMode___DateAndTimeSection > div {
+  margin-top: 25px;
+}
+.TableReservation__tables___MobileMode___DateAndTimeSection___selectedTable {
+  display: flex;
+  padding: 5px 5px;
+  margin-top: 35px !important;
+  border-radius: 12px;
+  gap: 8px;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--background-color-dark);
+}
+.TableReservation__tables___MobileMode___DateAndTimeSection___selectedTable___img
+  img {
+  width: 70px;
+  height: 70px;
+  object-fit: cover;
+  border-radius: 14px;
+}
+.TableReservation__tables___MobileMode___DateAndTimeSection___selectedTable
+  div:nth-child(2)
+  span {
+  color: var(--color-varer-light-reserv);
+  font-size: 16px;
+}
+.TableReservation__tables___MobileMode___DateAndTimeSection___selectedTable
+  div:nth-child(2)
+  p {
+  color: var(--color-light-reserv);
+  font-size: 12px;
+  margin-top: 7px;
+  line-height: 20px;
+}
+.TableReservation__tables___MobileMode___DateAndTimeSection___selectedTable___icon {
+  font-size: 1.1rem;
+  margin-bottom: -5px;
+  margin-left: 3px;
+}
+.TableReservation__tables___MobileMode___DateAndTimeSection___selectDate {
+  padding: 15px 8px;
+  background-color: var(--background-color-dark);
+  border-radius: 12px;
+}
+.TableReservation__tables___MobileMode___DateAndTimeSection___selectDate___title {
+  display: flex;
+  padding: 0 9px;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+.TableReservation__tables___MobileMode___DateAndTimeSection___selectDate___title
+  span {
+  &:nth-child(1) {
+    color: var(--color-varer-light-reserv);
+    font-size: 14px;
+  }
+  &:nth-child(2) {
+    color: var(--color-light-reserv);
+    font-size: 15px;
+  }
+}
+.TableReservation__tables___MobileMode___DateAndTimeSection___selectDate___title___icon {
+  /* padding: 4px;
+  font-size: 1.5rem;
+  background-color: #f5679b;
+  border-radius: 50%; */
+}
+.TableReservation__tables___MobileMode___DateAndTimeSection___selectDate___items {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+}
+.TableReservation__tables___MobileMode___DateAndTimeSection___selectDate___items
+  div {
+  display: flex;
+  width: 60px;
+  height: 75px;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  border-radius: 18px;
+  font-size: 14px;
+  gap: 10px;
+  background-color: var(--box-reservation-mobile-mode);
+  color: var(--color-light-reserv);
+  transition: all 200ms ease-in;
+}
+.TableReservation__tables___MobileMode___DateAndTimeSection___selectDate___items
+  div
+  span {
+  &:nth-child(1) {
+    font-weight: bold;
+  }
+  &:nth-child(2) {
+    text-wrap: nowrap;
+  }
+}
+.TableReservation__tables___MobileMode___DateAndTimeSection___selecTime {
+  padding: 15px 8px;
+  background-color: var(--background-color-dark);
+  border-radius: 12px;
+}
+.TableReservation__tables___MobileMode___DateAndTimeSection___selectTime___title {
+  padding: 0 9px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  text-align: right;
+}
+.TableReservation__tables___MobileMode___DateAndTimeSection___selectTime___title___icon {
+  font-size: 1.1rem;
+  color: var(--color-light-reserv);
+}
+.TableReservation__tables___MobileMode___DateAndTimeSection___selectTime___title
+  span {
+  font-size: 14px;
+  color: var(--color-varer-light-reserv);
+}
+.TableReservation__tables___MobileMode___DateAndTimeSection___selectTime___items {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+}
+.TableReservation__tables___MobileMode___DateAndTimeSection___selectTime___items
+  div {
+  display: flex;
+  width: 60px;
+  height: 32px;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  border-radius: 18px;
+  font-size: 14px;
+  gap: 10px;
+  background-color: var(--box-reservation-mobile-mode);
+  color: var(--color-light-reserv);
+  transition: all 200ms ease-in;
+}
+.TableReservation__tables___MobileMode___DateAndTimeSection___selectGuest {
+  display: flex;
+  padding: 15px 19px;
+  border-radius: 12px;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--background-color-dark);
+}
+.TableReservation__tables___MobileMode___DateAndTimeSection___selectGuest span {
+  color: var(--color-varer-light-reserv);
+}
+.TableReservation__tables___MobileMode___DateAndTimeSection___selectGuest___addbtnGuest
+  .NumberInputControl__handleIncreaseBtn,
+.TableReservation__tables___MobileMode___DateAndTimeSection___selectGuest___addbtnGuest
+  .NumberInputControl__handleDecreaseBtn {
+  width: 85px;
+  height: 37px;
+  border: none;
+  cursor: pointer;
+  background-color: var(--box-reservation-mobile-mode);
+  color: var(--color-light-reserv);
+  border-radius: 12px;
+}
+.TableReservation__tables___MobileMode___DateAndTimeSection___selectGuest___addbtnGuest
+  .NumberInputControl__handleInputChangeInput {
+  color: white;
+}
+.TableReservation__tables___MobileMode___DateAndTimeSection___selectGuest___addbtnGuest {
+  border: none;
+}
+.TableReservation__tables___MobileMode___DateAndTimeSection___writeNote {
+  padding: 15px 19px;
+  border-radius: 12px;
+  background-color: var(--background-color-dark);
+}
+.TableReservation__tables___MobileMode___DateAndTimeSection___writeNote span {
+  color: var(--color-varer-light-reserv);
+}
+.TableReservation__tables___MobileMode___DateAndTimeSection___writeNote
+  textarea {
+  width: 100%;
+  height: 70px;
+  padding: 9px;
+  margin-top: 20px;
+  border-radius: 12px;
+  font-size: 14px;
+  background-color: var(--box-reservation-mobile-mode);
+  color: var(--color-light-reserv);
+  border: none;
+  outline: none;
+}
+.TableReservation__tables___MobileMode___DateAndTimeSection___writeNote
+  textarea::placeholder {
+  font-size: 14px;
+  color: var(--color-light-reserv);
+}
+.activeDateInMobileMode {
+  background-color: var(--color-light-reserv) !important;
+  color: var(--box-reservation-mobile-mode) !important;
+}
+.activeTimeInMobileMode {
+    background-color: var(--color-light-reserv) !important;
+  color: var(--box-reservation-mobile-mode) !important;
+}
+@media only screen and (max-width: 1136px) {
+  .TableReservation__tables___items {
+    justify-content: space-evenly;
+  }
+}
+@media only screen and (max-width: 842px) {
+  .TableReservation__items {
+    gap: 7px;
+  }
+  .TableReservation__tables___items {
+    justify-content: center;
+  }
+  .TableReservation__tables___btn {
+    gap: 4px;
+  }
+  .TableReservation__tables___btn button {
+    padding: 4px 7px;
+    font-size: 11px;
+    line-height: 14p;
+  }
+}
+@media only screen and (max-width: 600px) {
+  .TableReservation__tables___MobileMode {
+    display: block;
+  }
+  .TableReservation {
+    margin: 0;
+  }
+  .TableReservation__information {
+    display: none;
+  }
+  .TableReservation__status,
+  .TableReservation__tables___btn,
+  .TableReservation__tables___items {
+    display: none;
+  }
+}

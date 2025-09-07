@@ -1,0 +1,225 @@
+@import url("./reset.css");
+@font-face {
+  font-family: "Vazir";
+  src: url("./font/Vazir/Vazir.ttf");
+}
+:root {
+  --background-color-body: white;
+  --background-color-light: #ff236c;
+  --background-color-dark: #e91e63;
+  --background-color-very-bright: #fce4ec;
+  --background-color-very-dark: #fce4ec;
+  --box-shadow-haeder: #f48fb1;
+  --box-background-light: #f2f3f4;
+  --box-background-table: #252e39;
+  --box-reservation-mobile-mode: #8e0736;
+  --color-text: #1d293d;
+  --color-textWhite: white;
+  --color-filter: "";
+  --color-textDark: rgb(0, 0, 0);
+  --color-text-light: rgb(119, 120, 120);
+  --color-text-dark: #d81b60;
+  --color-text-dark2: #d81b60;
+  --color-text-dark3: #d81b60;
+  --color-text-dark4: #314158;
+  --color-text-light5: #314158;
+  --color-light-reserv: #ffcbdd;
+  --color-varer-light-reserv: white;
+  --text-item-reser: #45556c;
+  --border-irem-reserv: rgb(193, 193, 193);
+  --color-text-light-dark: rgb(67, 69, 69);
+  --border-navbar: rgb(119, 120, 120);
+  --borderNav-color: #e2e2e3;
+  --borderNav2-color: #e2e2e3;
+  --hover-btnNav: rgba(255, 255, 255, 0.2);
+  --background-box: white;
+  --background-box2: #ff236c;
+  --green-background-haeder: #f0f4c3;
+  --pink-background-haeder: #fce4ec;
+  --yellow-background-haeder: #fbe9e7;
+  --blue-background-haeder: #e1f5fe;
+  --purple-background-haeder: #f7dff2;
+  --TopFoods-background-1: #ff236c;
+  --TopFoods-background-2: #fe4683;
+  --TopFoods-background-3: #fc5d92;
+  --TopFoods-background-4: #fb6597;
+  --TopFoods-background-5: #fc6f9e;
+  --TopFoods-background-6: #ff7ba7;
+  --TopFoods-background-7: #fe86ae;
+  --box-sahdow-chef: rgba(0, 0, 0, 0.3);
+  --color-btn-iconTheme: rgba(0, 0, 0, 0.4);
+  --recipe-background-box: #e91e63;
+  --box-img-chef: rgb(240, 189, 210);
+  --box-img-reservation: rgb(247, 219, 230);
+  --box-reservation-btn: #fce4ec;
+  --TableReservation-green-light: #c8e6c9;
+  --TableReservation-green-dark: #2e7d32;
+  --color-text-footer: rgb(119, 120, 120);
+  --color-Menu__list: rgb(97, 97, 97);
+  --background-Menu__list: #ebedef;
+  --background-menu: white;
+  --border-pro-size: rgb(193, 193, 193);
+  --border-pro-btn: rgb(72, 71, 71);
+  --background-pro-btn: #1d293d;
+  --font-weight-pro: 400;
+  --btn-background-btn-pro: white;
+  --border-color-comment: #e8e8e8;
+  --color-border-cart: #314158;
+  --color-icon-cart: #314158;
+  --color-text-cart: rgb(18, 20, 20);
+  --color-border-btn-cart: rgb(211, 211, 211);
+  --background-box-cart: #f8f9f9;
+  --border-cart-box-totalrice: "";
+  --border-bottom-reserTable: #e5e9ee;
+  --border-reserv-btn: #8d9cb0;
+  --background-btn-select: #cbfbf1;
+  --color-btn-select: #2a9689;
+  --color-reserv-derk: rgb(154, 164, 180);
+  --color-textbox-light-reserv: #8897ad;
+  --color-textbox-vare-light-reserv: #8897ad;
+}
+
+[data-theme="dark"] {
+  --background-color-body: #1a3e3eff;
+  --background-color-light: rgb(0, 255, 255);
+  --background-color-dark: rgb(49 109 109);
+  --background-color-very-bright: rgb(49 109 109);
+  --background-color-very-dark: rgb(176, 255, 255);
+  --background-box: rgb(49 109 109);
+  --background-box2: rgb(49 109 109);
+  --box-shadow-haeder: rgb(54, 141, 141);
+  --box-background-light: rgb(176, 255, 255);
+  --box-background-table: rgb(117, 198, 198);
+  --box-reservation-mobile-mode: #1a3e3e;
+  --color-textbox-light-reserv: rgb(176, 255, 255);
+  --color-btn-iconTheme: rgba(255, 255, 255, 0.3);
+
+  --color-text: rgb(0, 255, 255);
+  --borderNav-color: rgb(29, 186, 186);
+  --color-textWhite: rgb(0, 255, 255);
+  --color-filter: rgb(0, 255, 255);
+  --color-textDark: rgb(49 109 109);
+  --color-text-light: rgb(137, 198, 198);
+  --color-text-dark2: rgb(0, 255, 255);
+  --color-text-dark: #154545;
+  --color-text-light5: rgb(0, 255, 255);
+  --color-light-reserv: rgb(176, 255, 255);
+  --color-varer-light-reserv: #dbfffe;
+  --text-item-reser: rgb(171, 255, 255);
+  --color-text-dark4: rgb(136, 241, 241);
+  --color-text-light-dark: rgb(190, 255, 255);
+  --color-text-dark3: rgb(190, 255, 255);
+  --border-navbar: rgb(80, 244, 244);
+  --borderNav2-color: rgb(49 109 109);
+  --hover-btnNav: rgba(0, 242, 255, 0.2);
+  --hsla3: hsla(184, 100%, 50%, 0.75);
+  --background-brand: linear-gradient(
+    to top,
+    rgb(70, 151, 155),
+    rgb(40 255 252)
+  );
+  --text-shadow-brand: 2.7px 2.7px 0px rgba(0, 255, 255, 0.2);
+  --green-background-haeder: rgb(49 109 109);
+  --pink-background-haeder: rgb(49 109 109);
+  --yellow-background-haeder: rgb(49 109 109);
+  --blue-background-haeder: rgb(49 109 109);
+  --purple-background-haeder: rgb(49 109 109);
+  --TopFoods-background-1: rgb(65, 196, 196);
+  --TopFoods-background-2: rgb(71, 184, 184);
+  --TopFoods-background-3: rgb(80, 191, 191);
+  --TopFoods-background-4: rgb(84, 178, 178);
+  --TopFoods-background-5: rgb(95, 186, 186);
+  --TopFoods-background-6: rgb(101, 206, 206);
+  --TopFoods-background-7: rgb(103, 221, 221);
+  --box-sahdow-chef: "";
+  --recipe-background-box: radial-gradient(
+      at 0% 99%,
+      #00ffff 0px,
+      transparent 52%
+    ),
+    radial-gradient(at 28% 79%, #1b8a8c 0px, transparent 31%), #1c4b48;
+  --box-img-chef: #1a3e3eff;
+  --box-img-reservation: #1a3e3eff;
+  --box-reservation-btn: rgb(0, 255, 255);
+  --TableReservation-green-light: rgb(0, 255, 255);
+  --TableReservation-green-dark: #1a3e3eff;
+  --color-text-footer: rgb(176, 255, 255);
+  --color-Menu__list: rgb(0, 255, 255);
+  --background-Menu__list: #1a3e3eff;
+  --background-menu: radial-gradient(at 98% 8%, #00ffff 0px, transparent 20%),
+    radial-gradient(at 53% 10%, #15d1d1 -60px, transparent 35%),
+    radial-gradient(at 4% 7%, #00ffff 0px, transparent 20%),
+    radial-gradient(at 22% 10%, #2cffff 0px, transparent 50%),
+    radial-gradient(at 80% 10%, #2cffff 0px, transparent 50%),
+    radial-gradient(at 50% 10%, #2cc0c0 0px, transparent 50%), #1c4b48;
+  --border-pro-size: rgb(0, 255, 255);
+  --background-pro-btn: rgb(20, 240, 240);
+  --border-pro-btn: rgb(20, 240, 240);
+  --font-weight-pro: bold;
+  --btn-background-btn-pro: rgb(27, 91, 91);
+  --border-color-comment: rgb(36, 141, 141);
+  --color-border-cart: black;
+  --color-icon-cart: #1a3e3eff;
+  --color-text-cart: rgb(192, 255, 255);
+  --color-border-btn-cart: rgb(52, 132, 132);
+  --background-box-cart: rgb(49 109 109);
+  --border-cart-box-totalrice: rgb(79, 141, 141);
+  --border-bottom-reserTable: #2c797c;
+  --border-reserv-btn: rgb(0, 255, 255);
+  --border-irem-reserv: rgb(171, 255, 255);
+  --background-btn-select: rgb(0, 255, 255);
+  --color-btn-select: #1a3e3e;
+  --color-reserv-derk: rgb(90, 173, 175);
+  --color-textbox-vare-light-reserv: rgb(105, 183, 183);
+}
+
+html {
+  box-sizing: border-box;
+}
+body {
+  font-family: "Vazir";
+  direction: rtl;
+  overflow-x: hidden;
+  background-color: var(--background-color-body);
+}
+*,
+*::after,
+*::before {
+  box-sizing: inherit;
+  margin: 0;
+  font: inherit;
+  transition: all 80ms ease-in-out;
+}
+
+.container {
+  padding: 0 140px;
+}
+.link {
+  text-decoration: none;
+}
+.app__theme {
+  display: none;
+}
+@media only screen and (max-width: 1280px) {
+  .container {
+    padding: 0 65px;
+  }
+}
+@media only screen and (max-width: 991px) {
+  .container {
+    padding: 0 28px;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .container {
+    padding: 0 6px;
+  }
+}
+@media only screen and (max-width: 600px) {
+  .container {
+    padding: 0 18px;
+  }
+  .app__theme {
+    display: block;
+  }
+}

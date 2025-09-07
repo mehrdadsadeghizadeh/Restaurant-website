@@ -1,0 +1,23 @@
+@media only screen and (max-width: 600px) {
+  .theme {
+    display: block;
+    width: 48px;
+    height: 48px;
+    position: fixed;
+    top: 47%;
+    left: 32px;
+    background-color: var(--color-btn-iconTheme);
+    display: flex;
+    border-radius: 50%;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    z-index: 1031;
+  }
+  .icons-theme {
+    display: flex;
+    color: rgb(255, 255, 255);
+    transition: all 0.3s ease-in !important;
+    font-size: 2rem;
+  }
+}

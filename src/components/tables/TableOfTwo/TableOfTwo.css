@@ -1,0 +1,108 @@
+.TableTwo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  width: 200px;
+  height: 185px;
+  cursor: pointer;
+}
+.TableTwo__table {
+  width: 120px;
+  height: 100px;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #45556c;
+  font-weight: bold;
+  font-size: 14px;
+  background-color: var(--background-box);
+  border-radius: 10px;
+  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+  position: absolute;
+  z-index: 1;
+}
+.TableTwo__table {
+  flex-direction: column;
+  gap: 8px;
+  color: var(--color-text-dark4);
+}
+.TableTwo__table span:nth-child(2) {
+  color: var(--color-textbox-light-reserv);
+  font-size: 12px;
+}
+.TableTwo__booked {
+  position: absolute;
+  top: 12px;
+  right: 0;
+  font-size: 10px;
+  color: var(--background-color-light);
+  transform: rotate(45deg);
+}
+.TableTwo__chair {
+  width: 42px;
+  height: 42px;
+  background-color: var(--box-background-table);
+  border-radius: 10px;
+  box-shadow: 1px 1px 3px rgba(0, 0, 0, 0.1);
+  position: absolute;
+  z-index: 0;
+}
+.TableTwo__chair-1 {
+  top: 10px;
+  left: calc(50% - 22px);
+}
+.TableTwo__chair-2 {
+  bottom: 10px;
+  left: calc(50% - 22px);
+  transform: rotate(180deg);
+}
+.TableTwo__chair-3 {
+  left: 10px;
+  top: calc(50% - 19px);
+  transform: rotate(-90deg);
+}
+.TableTwo__chair-4 {
+  right: 10px;
+  top: calc(50% - 19px);
+  transform: rotate(90deg);
+}
+
+@media only screen and (max-width: 600px) {
+  .TableTwo {
+    width: 60px;
+    height: 100px;
+  }
+  .TableTwo__table {
+    width: 60px;
+    height: 80px;
+  }
+  .TableTwo__chair {
+    width: 31px;
+    height: 30px;
+  }
+  .TableTwo__chair-1 {
+    top: -11px;
+    left: calc(50% - 16px);
+  }
+  .TableTwo__chair-2 {
+    bottom: -11px;
+    left: calc(50% - 16px);
+    transform: rotate(180deg);
+  }
+  .TableTwo__table span:nth-child(1) {
+    font-size: 11px;
+  }
+  .TableTwo__table span:nth-child(2) {
+    font-size: 9px;
+  }
+  .TableTwo__booked {
+    position: absolute;
+    top: 9px;
+    right: -2px;
+    font-size: 8px;
+    color: var(--background-color-light);
+    transform: rotate(45deg);
+}
+}
